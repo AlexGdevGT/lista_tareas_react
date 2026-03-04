@@ -1,0 +1,19 @@
+{
+  "notas": [
+    {
+      "id": "1",
+      "text": "Aprender react",
+      "completed": false
+    },
+    {
+      "id": "2",
+      "text": "Hacer ejercicio",
+      "completed": true
+    },
+    {
+      "id": "3",
+      "text": "Leer un capítulo de un libro",
+      "completed": true
+    }
+  ]
+}

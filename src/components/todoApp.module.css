@@ -1,0 +1,75 @@
+.titulo {
+    font-size: 2rem;
+    color: orange;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.noteList {
+    list-style: none;
+    padding: 20px;
+    margin: 0;
+}
+
+.noteItem {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    font-size: 1.3em;
+    flex-wrap: wrap;
+}
+
+.iconsContainer {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    svg {
+        cursor: pointer;
+    }
+}
+
+.iconsChecks {
+    margin-left: 8px;
+    margin-right: 8px;
+    svg {
+        cursor: pointer;
+    }
+}
+
+.editForm {
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #f8f9fa;
+    border-radius: 6px;
+    width: 100%;
+}
+
+.editInput {
+    width: 100%;
+    padding: 8px;
+    font-size: 1.1em;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+.saveButton, .cancelButton {
+    padding: 5px 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.saveButton {
+    background-color: #28a745;
+}
+
+.cancelButton {
+    background-color: #dc3545;
+}
+
+.row:hover {
+    background-color: #323233; 
+}
